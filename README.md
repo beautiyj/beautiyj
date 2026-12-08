@@ -1,4 +1,4 @@
-# 💼 포트폴리오 (Portfolio)
+# 💼 포트폴리오 (Portfolio) [Notion 포트폴리오](https://voracious-litter-c56.notion.site/4307a24180ad801a88a0d9541c4f2201?v=4307a24180ad80a6bf3a000c2a83cfa6&source=copy_link)
 
 ## ✉️ Contact & Links
 * **Email:** beautiyj@naver.com
